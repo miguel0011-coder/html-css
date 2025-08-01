@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(170, 180, 180);
+}
+
+.avançado {
+    color: red;
+}
+
+.medio {
+    color: yellow;
+}
+
+.basico {
+    color: green;
+}
+
+.subtitulo {
+    color: blue;
+
+}
+
+#principal {
+    color: aqua;
+    text-align: center;
+    background-color: whitesmoke;
+    margin: auto;
+    width: 500px;
+    border-radius: 10px;
+}
